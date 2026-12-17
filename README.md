@@ -1,4 +1,5 @@
 # 6.4210 Final Project
+## Matteo Paz (perception) & Nico Rios (control, bc)
 
 Teleoperate a Franka Panda in robosuite with one hand in front of a dual-camera iPhone, save the runs, and train
 robomimic behaviour-cloning policies on them. Matteo Paz and Nicolas Rios, MIT 6.4210, Fall 2026.
@@ -7,6 +8,8 @@ robomimic behaviour-cloning policies on them. Matteo Paz and Nicolas Rios, MIT 6
 
 **[Paper (PDF)](GEEKBAR.pdf)** · **[Video](https://www.youtube.com/watch?v=HZC7PZOLNpg)** ·
 **[SETUP.md](SETUP.md)** (how it works, measurements)
+
+![The teleoperation page: task and tracker controls, the simulated Panda, and the iPhone preview](docs/interface.png)
 
 ## What you need
 
